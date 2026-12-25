@@ -1,5 +1,7 @@
 # VectorDB in C++
 
+![C++](https://img.shields.io/badge/C%2B%2B-264653?style=flat-square) ![HNSW](https://img.shields.io/badge/HNSW-20645D?style=flat-square) ![Ollama](https://img.shields.io/badge/Ollama-46576D?style=flat-square)
+
 [Search algorithms](#algorithm-deep-dive) · [REST API](#rest-api-reference) · [Portfolio](https://portfolio-nu-smoky-34.vercel.app) · [LinkedIn](https://linkedin.com/in/abhinav-gupta99109)
 
 Compare three nearest-neighbor search strategies on the same vectors. Start with brute force as an exact baseline, then compare the results and latency of KD-tree and HNSW search in the web interface.
