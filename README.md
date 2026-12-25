@@ -1,16 +1,16 @@
-# VectorDB — Build a Vector Database from Scratch in C++
+# VectorDB in C++
 
-A fully working **Vector Database** built from scratch in C++ with a web UI.  
-Implements **HNSW**, **KD-Tree**, and **Brute Force** search algorithms side-by-side, plus a **RAG pipeline** powered by a local LLM via Ollama.
+[Search algorithms](#algorithm-deep-dive) · [REST API](#rest-api-reference) · [Portfolio](https://portfolio-nu-smoky-34.vercel.app) · [LinkedIn](https://linkedin.com/in/abhinav-gupta99109)
 
+Compare three nearest-neighbor search strategies on the same vectors. Start with brute force as an exact baseline, then compare the results and latency of KD-tree and HNSW search in the web interface.
 
----
+The demo includes a PCA visualization and a document question-answering workflow using Ollama.
 
 ## What This Project Does
 
 | Feature | Description |
 |---|---|
-| **3 Search Algorithms** | HNSW (production-grade), KD-Tree, Brute Force — run all three and compare speed |
+| **3 Search Algorithms** | HNSW, KD-Tree, Brute Force — run all three and compare speed |
 | **3 Distance Metrics** | Cosine similarity, Euclidean distance, Manhattan distance |
 | **16D Demo Vectors** | 20 pre-loaded semantic vectors across 4 categories (CS, Math, Food, Sports) |
 | **2D PCA Scatter Plot** | Live visualization of semantic space — watch clusters form |
@@ -130,11 +130,11 @@ You should see both models listed.
 Open **PowerShell** and run:
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/VectorDB.git
-cd VectorDB
+git clone https://github.com/nmit-1nt23cs006/VectorDB_froms_scratch_Cpp.git
+cd VectorDB_froms_scratch_Cpp
 ```
 
-*(Replace `YOUR_USERNAME` with the actual GitHub username)*
+
 
 ---
 
